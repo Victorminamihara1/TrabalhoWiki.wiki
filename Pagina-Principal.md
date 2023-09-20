@@ -58,9 +58,5 @@
 
 * Email:`minamihara@edu.unifil.br`
 
-
-***
-
-
 * Youtube:[Top videos do Youtube](https://www.youtube.com/shorts/ObXsp-TCU3c)
 
