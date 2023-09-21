@@ -1,5 +1,5 @@
 
-# Bem-Vindo as maravilhas do IndioBombadoEmo
+# Bem-Vindo ao projeto da hipotech
 
 ![https://media.tenor.com/pQf6_ENTlAQAAAAd/pablo-ulw.gif](https://media.tenor.com/pQf6_ENTlAQAAAAd/pablo-ulw.gif);
 
@@ -9,7 +9,10 @@
 
 # Visão Geral do Projeto
 
-# Guia de Contribuição 
+# Problemas 
+
+ Quais são os problemas que nós iremos resolver:
+
 
 # APIs
 
